@@ -23,35 +23,15 @@
 
 <section class="service">
 
-     <div class="home-buttons" data-aos="fade-up" data-aos-delay="100">
-
-  <!-- CENTER BUTTON -->
+    <div class="home-buttons" data-aos="fade-up" data-aos-delay="100">
   <button class="btn-quote" onclick="openForm('center')">
     <i class="bi bi-file-earmark-text"></i>Get a Free Quote
   </button>
 
-  <!-- FORM (ONLY ONE) -->
-  <div id="quoteForm" class="form-popup">
-    <form class="form-container" onsubmit="sendToWhatsApp(event)">
-      <h2>Get a Quote</h2>
-
-      <input type="text" id="name" placeholder="Your Name" required>
-      <input type="text" id="language" placeholder="Language (Eg: English to Arabic)" required>
-      <textarea id="message" placeholder="Your Message"></textarea>
-
-      <div class="btn-group">
-        <button type="submit" class="btn-submit">Submit</button>
-        <button type="button" class="btn-close2" onclick="closeForm()">Close</button>
-      </div>
-    </form>
-  </div>
-
-  <!-- WHATSAPP BUTTON -->
   <button class="btn-Whatsapp" onclick="openWhatsApp()">
-    <i class="bi bi-whatsapp" style="color:tan"></i> 
+    <i class="bi bi-whatsapp" style="color:tan"></i>
     <span id="whats"> WhatsApp Us</span>
   </button>
-
 </div>
 
 
@@ -103,6 +83,20 @@
     </div>
 </section>
 
+<div id="quoteForm" class="form-popup">
+  <form class="form-container" onsubmit="sendToWhatsApp(event)">
+    <h2>Get a Quote</h2>
+
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="language" placeholder="Language (Eg: English to Arabic)" required>
+    <textarea id="message" placeholder="Your Message"></textarea>
+
+    <div class="btn-group">
+      <button type="submit" class="btn-submit">Submit</button>
+      <button type="button" class="btn-close2" onclick="closeForm()">Close</button>
+    </div>
+  </form>
+</div>
 
 <section class="language">
         <h2 class="lang-head"><span id="first-letter">L</span >anguages <span id="first-letter" >W</span>e <span id="first-letter">T</span>ranslate</h2>

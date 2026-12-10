@@ -437,6 +437,7 @@ body { padding-top: 76px; }
    OUR SERVICES (strip)
 ========================================================= */
 .service {
+  z-index:0;
   width: 100%;
   padding: 72px 24px;
   text-align: center;
@@ -1385,3 +1386,5 @@ body { padding-top: 76px; }
     scroll-behavior: auto !important;
   }
 }
+
+
